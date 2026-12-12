@@ -19,3 +19,11 @@
     if (b) { v = b.dataset.setlang; set(v); }
   });
 })();
+
+// Phone menu: the nav folds behind one button on small screens.
+document.addEventListener("click", function (e) {
+  var b = e.target.closest && e.target.closest(".menu-btn");
+  if (!b) return;
+  var open = b.closest(".bar-top").classList.toggle("open");
+  b.setAttribute("aria-expanded", String(open));
+});
