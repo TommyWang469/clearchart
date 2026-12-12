@@ -4,6 +4,7 @@
 
 const ITEMS = {
   xrays: "All X-rays taken (bitewings, periapicals, panoramic, and any CBCT scans), at full resolution",
+  baseline: "All earlier X-rays on file (including any baseline images), so changes over time can be compared",
   photos: "Any intraoral photographs",
   perio: "Periodontal charting (six-point pocket depths, bleeding on probing, recession, mobility), if it was done",
   notes: "The dentist's clinical notes and diagnosis",
@@ -18,6 +19,7 @@ const ALL_RECORDS = "All records in the patient's designated record set, includi
 const KINDS = {
   dental: { title: "Dental", label: "dental" },
   orthok: { title: "Optometry and Ortho-K", label: "optometry and Orthokeratology (Ortho-K)" },
+  other: { title: "Health", label: "health" },
 };
 
 function addDays(iso, n) {
