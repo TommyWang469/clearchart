@@ -20,10 +20,32 @@
   });
 })();
 
-// Phone menu: the nav folds behind one button on small screens.
-document.addEventListener("click", function (e) {
-  var b = e.target.closest && e.target.closest(".menu-btn");
-  if (!b) return;
-  var open = b.closest(".bar-top").classList.toggle("open");
-  b.setAttribute("aria-expanded", String(open));
+// Keep the project links and phone navigation dismissible with mouse or keyboard.
+document.addEventListener("DOMContentLoaded", function () {
+  var bar = document.querySelector(".bar-top");
+  var menu = bar.querySelector(".menu-btn");
+  var project = bar.querySelector("details");
+  function showMenu(open) {
+    bar.classList.toggle("open", open);
+    menu.setAttribute("aria-expanded", String(open));
+  }
+  document.addEventListener("focusin", function (e) {
+    if (!project.contains(e.target)) project.open = false;
+    if (!bar.contains(e.target)) showMenu(false);
+  });
+  document.addEventListener("click", function (e) {
+    if (!project.contains(e.target)) project.open = false;
+    if (menu.contains(e.target)) showMenu(!bar.classList.contains("open"));
+    else if (!bar.contains(e.target) || e.target.closest("a")) showMenu(false);
+  });
+  document.addEventListener("keydown", function (e) {
+    if (e.key !== "Escape") return;
+    if (project.open) {
+      project.open = false;
+      project.querySelector("summary").focus();
+    } else if (bar.classList.contains("open")) {
+      showMenu(false);
+      menu.focus();
+    }
+  });
 });

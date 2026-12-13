@@ -9,7 +9,7 @@
 <meta property="og:title" content="ClearChart: get your dental and eye records in California">
 <meta property="og:description" content="California dental and eye clinics must send copies of your records within 15 days of your request. Make the request letter here, free.">
 <meta property="og:type" content="website">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231F5F5B'/%3E%3Crect x='8' y='7' width='16' height='19' rx='2' fill='%23FFFFFF'/%3E%3Crect x='11' y='12' width='10' height='2' fill='%231F5F5B'/%3E%3Crect x='11' y='16' width='10' height='2' fill='%231F5F5B'/%3E%3Crect x='11' y='20' width='6' height='2' fill='%23FFE08A'/%3E%3C/svg%3E">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Public+Sans:ital,wght@0,400..800;1,400&display=swap" rel="stylesheet">
@@ -18,54 +18,69 @@
 </head>
 <body>
 <a class="skip" href="#main"><span class="en">Skip to content</span><span class="zh">跳到正文</span></a>
-<aside class="notice" aria-label="About this site"><p><span class="en">ClearChart is a free, independent student project. It is not a government or clinic website.</span><span class="zh">ClearChart是一个免费、独立的学生项目，不是政府或诊所网站。</span></p></aside>
-<header class="bar-top"><div class="wrap">
-  <a class="brand" href="index.html"><svg class="logo" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="6" fill="#1F5F5B"/><rect x="8" y="7" width="16" height="19" rx="2" fill="#fff"/><rect x="11" y="12" width="10" height="2" fill="#1F5F5B"/><rect x="11" y="16" width="10" height="2" fill="#1F5F5B"/><rect x="11" y="20" width="6" height="2" fill="#FFE08A"/></svg>ClearChart</a>
-  <button class="menu-btn" type="button" aria-expanded="false" aria-controls="mainnav"><span class="en">Menu</span><span class="zh">菜单</span></button>
-  <nav aria-label="Main" id="mainnav"><ul><li><a href="index.html" aria-current="page"><span class="en">Get your records</span><span class="zh">申请记录</span></a></li><li><a href="rights.html"><span class="en">If they say…</span><span class="zh">如果诊所说…</span></a></li><li><a href="ai.html"><span class="en">Ask AI</span><span class="zh">问AI</span></a></li><li><a href="why.html"><span class="en">Why it matters</span><span class="zh">为什么重要</span></a></li><li><a href="act.html"><span class="en">How we'll advocate</span><span class="zh">如何倡导</span></a></li><li><a href="join.html"><span class="en">Volunteer</span><span class="zh">志愿者</span></a></li><li><a href="method.html"><span class="en">How we know</span><span class="zh">依据</span></a></li><li><a href="about.html"><span class="en">About</span><span class="zh">关于</span></a></li></ul></nav>
+<aside class="notice" aria-label="About this site"><div class="wrap">
+  <p><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M12 11v5m0-9v.3"/></svg><span class="en">An independent student project. Not a government or clinic website.</span><span class="zh">独立学生项目，非政府或诊所网站。</span></p>
   <div class="langs" role="group" aria-label="Language / 语言">
-    <button type="button" data-setlang="en">English</button><button type="button" data-setlang="zh">中文</button>
+    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4" ry="9.5"/><path d="M3 12h18"/></svg><button type="button" data-setlang="en" lang="en">English</button><button type="button" data-setlang="zh" lang="zh-Hans">中文</button>
   </div>
+</div></aside>
+<header class="bar-top"><div class="wrap">
+  <a class="brand" href="index.html"><img src="logo.svg" width="40" height="40" alt="">ClearChart</a>
+  <button class="menu-btn" type="button" aria-expanded="false" aria-controls="mainnav"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg><span class="en">Menu</span><span class="zh">菜单</span></button>
+  <nav aria-label="Main" id="mainnav"><ul>
+    <li><a href="index.html" aria-current="page"><span class="en">Home</span><span class="zh">首页</span></a></li>
+    <li><a href="rights.html"><span class="en">Your rights</span><span class="zh">你的权利</span></a></li>
+    <li><a href="ai.html"><span class="en">AI guide</span><span class="zh">AI 指南</span></a></li>
+    <li><details><summary><span class="en">Our project</span><span class="zh">项目介绍</span></summary><ul>
+      <li><a href="about.html"><span class="en">About ClearChart</span><span class="zh">关于 ClearChart</span></a></li>
+      <li><a href="why.html"><span class="en">Why it matters</span><span class="zh">为什么重要</span></a></li>
+      <li><a href="act.html"><span class="en">Advocacy plan</span><span class="zh">倡导计划</span></a></li>
+      <li><a href="method.html"><span class="en">Sources &amp; methods</span><span class="zh">资料来源与方法</span></a></li>
+    </ul></details></li>
+    <li><a href="join.html"><span class="en">Volunteer</span><span class="zh">志愿者</span></a></li>
+  </ul></nav>
+  <a class="btn nav-cta" href="#letter"><span class="en">Start my letter</span><span class="zh">写申请信</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
 </div></header>
 <main id="main">
 <header class="hero"><div class="wrap">
-  <h1><span class="en">Your records, sent within 15 days.</span><span class="zh">诊所须在15天内发出你的记录。</span></h1>
-  <p class="lede"><span class="en">California dental and eye clinics must send copies of your records <span class="mark">within 15 days</span> of your request. Make a free request letter for yourself or your child.</span><span class="zh">加州牙科和眼科诊所收到申请后，须在<span class="mark">15天内</span>寄出你的记录副本。为你自己或孩子免费写一封申请信。</span></p>
-  <form class="starter" id="starter">
-    <fieldset><legend><span class="en">Records from</span><span class="zh">记录来自</span></legend><div class="seg">
-      <label><input type="radio" name="s-kind" value="dental" checked><span class="pill"><span class="en">Dental</span><span class="zh">牙科</span></span></label>
-      <label><input type="radio" name="s-kind" value="orthok"><span class="pill"><span class="en">Eye care / Ortho-K</span><span class="zh">眼科／塑形镜</span></span></label>
-      <label><input type="radio" name="s-kind" value="other"><span class="pill"><span class="en">Other small clinic</span><span class="zh">其他小诊所</span></span></label>
-    </div></fieldset>
-    <fieldset><legend><span class="en">For</span><span class="zh">为谁申请</span></legend><div class="seg">
-      <label><input type="radio" name="s-who" value="self" checked><span class="pill"><span class="en">Me</span><span class="zh">我自己</span></span></label>
-      <label><input type="radio" name="s-who" value="child"><span class="pill"><span class="en">My child</span><span class="zh">我的孩子</span></span></label>
-    </div></fieldset>
-    <div class="starter-go"><p class="note"><span class="en">Free. Nothing you type leaves this page.</span><span class="zh">免费。你输入的内容不会离开本页。</span></p><button type="submit" class="btn"><span class="en">Start my letter</span><span class="zh">开始写申请信</span></button></div>
-  </form>
-  <p class="hero-links"><a href="rights.html"><span class="en">What if they say no?</span><span class="zh">如果诊所拒绝怎么办？</span></a><a href="ai.html"><span class="en">Ask AI about your records</span><span class="zh">请AI解读你的记录</span></a></p>
-  <div class="facts">
-  <div class="fact"><b><span class="en">15 days</span><span class="zh">15天</span></b><p><span class="en">to send copies after your request (Cal. Health &amp; Safety Code § 123110(b)).</span><span class="zh">收到申请后发送副本的期限（加州《健康与安全法典》§ 123110(b)）。</span></p></div>
-  <div class="fact"><b>$0.25</b><p><span class="en">per page is the most an office may charge for paper copies (§ 123110(j)).</span><span class="zh">纸质副本每页收费上限（§ 123110(j)）。</span></p></div>
-  <div class="fact"><b><span class="en">Unpaid bill?</span><span class="zh">有欠费？</span></b><p><span class="en">Records can't be held back because of an unpaid bill for care (§ 123110(i)).</span><span class="zh">诊所不能因为未付的诊疗费而扣留记录（§ 123110(i)）。</span></p></div>
-</div>
+  <p class="kicker"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12s-8-7-8-12a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.7"/></svg><span class="en">For California patients</span><span class="zh">加州患者指南</span></p>
+  <h1><span class="en">Request your<br><em>health records.</em></span><span class="zh">申请你的<br><em>医疗记录</em></span></h1>
+  <p class="lede"><span class="en">Create a free letter to request dental, eye care, or other health records for yourself or your child.</span><span class="zh">免费生成申请信，为你自己或孩子索取牙科、眼科或其他医疗记录。</span></p>
+  <div class="hero-cta">
+    <a class="btn" href="#letter"><span class="en">Start my letter</span><span class="zh">开始写申请信</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
+    <a class="btn ghost" href="rights.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14"/></svg><span class="en">Know your rights</span><span class="zh">了解你的权利</span></a>
+  </div>
+  <p class="privacy"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3m-4 4v3"/></svg><span class="en">No sign-up. Your information stays on your device.</span><span class="zh">无需注册。你填写的信息只保留在自己的设备上。</span></p>
 </div></header>
 
-<section><div class="wrap tool">
+<div class="facts"><div class="wrap">
+  <div class="fact"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18m-13 5 3 3 5-5"/></svg><div><b><span class="en">15-day deadline</span><span class="zh">15 天期限</span></b>
+    <p><span class="en">Clinics generally have 15 days to send copies after receiving your request.</span><span class="zh">诊所一般须在收到申请后 15 天内发出副本。</span> <a href="method.html#law">§ 123110(b)</a></p></div></div>
+  <div class="fact"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 21V3l3 1.5L12 3l4 1.5L19 3v18l-3-1.5-4 1.5-4-1.5Z"/><path d="M14.5 8.5H11a1.75 1.75 0 0 0 0 3.5h2a1.75 1.75 0 0 1 0 3.5H9.5M12 7v1.5m0 7V17"/></svg><div><b><span class="en">$0.25 per page</span><span class="zh">每页 0.25 美元</span></b>
+    <p><span class="en">The most a clinic can charge per page for standard paper copies.</span><span class="zh">普通纸质副本每页收费不得超过这个金额。</span> <a href="method.html#law">§ 123110(j)</a></p></div></div>
+  <div class="fact"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2q3 2.5 8 3v6q0 7-8 11-8-4-8-11V5q5-.5 8-3Z"/><path d="m8.5 12 2.5 2.5 5-5"/></svg><div><b><span class="en">Unpaid bills</span><span class="zh">未付账单</span></b>
+    <p><span class="en">A clinic can’t withhold your records because you owe money for care.</span><span class="zh">诊所不能因你尚未付清诊疗费而扣留记录。</span> <a href="method.html#law">§ 123110(i)</a></p></div></div>
+</div></div>
+
+<section id="letter" tabindex="-1"><div class="wrap">
+  <h2><span class="en">Create your request letter</span><span class="zh">填写申请信</span></h2>
+  <p class="intro"><span class="en">Choose your records and fill in the details. Review the letter, then send it to your clinic from your own email.</span><span class="zh">选择所需的记录并填写信息。核对信件后，用自己的邮箱发给诊所。</span></p>
+  <noscript><p class="callout"><span class="en">Turn on JavaScript to generate your letter on this device.</span><span class="zh">请启用 JavaScript，在此设备上生成信件。</span></p></noscript>
+  <div class="tool">
   <form id="req" autocomplete="off" novalidate>
     <fieldset>
-      <legend><span class="en">1. What kind of records?</span><span class="zh">1. 哪类记录？</span></legend>
+      <legend><span class="number">1</span><span class="en">What kind of records?</span><span class="zh">哪类记录？</span></legend>
       <label class="choice"><input type="radio" name="kind" value="dental" checked><span><span class="en">Dental (dentist, orthodontist)</span><span class="zh">牙科（牙医、正畸）</span></span></label>
       <label class="choice"><input type="radio" name="kind" value="orthok"><span><span class="en">Eye care / Ortho-K (optometrist)</span><span class="zh">眼科 / 角膜塑形镜 Ortho-K（验光师）</span></span></label>
-      <label class="choice"><input type="radio" name="kind" value="other"><span><span class="en">Other small clinic (doctor, chiropractor, physical therapist, and more)</span><span class="zh">其他小诊所（医生、脊椎按摩师、物理治疗师等）</span></span></label>
+      <label class="choice"><input type="radio" name="kind" value="other"><span><span class="en">Other clinic (doctor, physical therapist, and more)</span><span class="zh">其他小诊所（医生、脊椎按摩师、物理治疗师等）</span></span></label>
     </fieldset>
     <fieldset>
-      <legend><span class="en">2. Whose records?</span><span class="zh">2. 谁的记录？</span></legend>
+      <legend><span class="number">2</span><span class="en">Whose records?</span><span class="zh">谁的记录？</span></legend>
       <label class="choice"><input type="radio" name="who" value="self" checked><span><span class="en">Mine</span><span class="zh">我自己的</span></span></label>
       <label class="choice"><input type="radio" name="who" value="child"><span><span class="en">My child's (I'm the parent or guardian)</span><span class="zh">我孩子的（我是父母或监护人）</span></span></label>
     </fieldset>
     <fieldset>
-      <legend><span class="en">3. Details (they stay on this page)</span><span class="zh">3. 信息（只留在本页面）</span></legend>
+      <legend><span class="number">3</span><span class="en">Clinic and patient details</span><span class="zh">诊所和患者信息</span></legend>
       <label class="field"><span><span class="en">Clinic name</span><span class="zh">诊所名称</span></span><input type="text" id="clinic"></label>
       <label class="field"><span><span class="en">Patient's full name</span><span class="zh">患者全名</span></span><input type="text" id="patient"></label>
       <label class="field"><span><span class="en">Patient's date of birth (MM/DD/YYYY)</span><span class="zh">患者出生日期（月/日/年）</span></span><input type="text" id="dob" inputmode="numeric"></label>
@@ -75,7 +90,7 @@
       <label class="field"><span><span class="en">Your phone (optional)</span><span class="zh">你的电话（可选）</span></span><input type="tel" id="phone"></label>
     </fieldset>
     <fieldset>
-      <legend><span class="en">4. What to ask for</span><span class="zh">4. 需要哪些记录</span></legend>
+      <legend><span class="number">4</span><span class="en">What to ask for</span><span class="zh">需要哪些记录</span></legend>
       <div data-kind="dental">
         <label class="choice"><input type="checkbox" name="item" value="xrays" checked><span><span class="en">X-rays</span><span class="zh">X光片</span></span></label>
         <label class="choice"><input type="checkbox" name="item" value="baseline"><span><span class="en">Earlier X-rays on file (to compare changes over time)</span><span class="zh">以前的X光片（用于比较前后变化）</span></span></label>
@@ -94,15 +109,16 @@
       <div data-kind="other" hidden>
         <p class="note"><span class="en">The letter asks for all records. The same California law covers <a href="act.html#all-clinics">many kinds of small clinics</a>.</span><span class="zh">信件会申请全部记录。同一部加州法律适用于<a href="act.html#all-clinics">许多类型的小诊所</a>。</span></p>
       </div>
-      <p class="note"><span class="en">Untick everything to ask for all records instead.</span><span class="zh">全部不勾选，则申请全部记录。</span></p>
+      <p class="note" id="all-note"><span class="en">Untick everything to ask for all records instead.</span><span class="zh">全部不勾选，则申请全部记录。</span></p>
     </fieldset>
+    <a class="btn review" href="#preview"><span class="en">Review my letter</span><span class="zh">核对申请信</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
   </form>
 
-  <div class="out">
-    <h2><span class="en">Your letter</span><span class="zh">你的申请信</span></h2>
-    <p class="note"><span class="en">The letter is in English because it goes to the clinic. Send it from your own email so you keep a dated copy.</span><span class="zh">信件是英文的，因为要发给诊所。请用你自己的邮箱发送，这样你会保留一份带日期的副本。</span></p>
-    <label class="field"><span><span class="en">Subject</span><span class="zh">主题</span></span><input type="text" id="subject" readonly lang="en"></label>
-    <label class="field"><span><span class="en">Message</span><span class="zh">正文</span></span><textarea id="body" rows="18" readonly lang="en"></textarea></label>
+  <div class="out" id="preview" tabindex="-1">
+    <h2><span class="en">Letter preview</span><span class="zh">申请信预览</span></h2>
+    <p class="note"><span class="en">Your letter updates as you type. Fill in any remaining brackets before sending.</span><span class="zh">英文信件会自动更新。发送前，请补全方括号里的内容。</span></p>
+    <label class="field"><span><span class="en">Subject</span><span class="zh">主题</span></span><textarea id="subject" rows="2" readonly lang="en"></textarea></label>
+    <label class="field"><span><span class="en">Message</span><span class="zh">正文</span></span><textarea id="body" rows="12" readonly lang="en"></textarea></label>
     <button type="button" class="btn" id="copy"><span class="en">Copy letter</span><span class="zh">复制信件</span></button>
     <a class="btn ghost" id="mail" href="#"><span class="en">Open in my email app</span><span class="zh">在邮件应用中打开</span></a>
     <p class="note" id="copied" role="status"></p>
@@ -116,6 +132,7 @@
       <p class="days-key" aria-hidden="true"><span><span class="en">Day 1</span><span class="zh">第1天</span></span><span><span class="en">Day 10: check</span><span class="zh">第10天：检查</span></span><span><span class="en">Day 15: deadline</span><span class="zh">第15天：截止</span></span></p>
       <a class="btn ghost" id="cal" href="#" download="records-request-reminders.ics"><span class="en">Add reminders to my calendar</span><span class="zh">添加日历提醒</span></a>
     </div>
+  </div>
   </div>
 </div></section>
 
@@ -137,9 +154,9 @@
 </div></section>
 </main>
 <footer><div class="wrap">
-  <p class="wordmark" aria-hidden="true">ClearChart</p>
+  <a class="brand" href="index.html"><img src="logo.svg" width="36" height="36" alt="">ClearChart</a>
   <nav class="foot-cols" aria-label="Footer">
-    <div><p class="foot-h"><span class="en">Get help</span><span class="zh">获取帮助</span></p><ul><li><a href="index.html"><span class="en">Get your records</span><span class="zh">申请记录</span></a></li><li><a href="rights.html"><span class="en">If they say…</span><span class="zh">如果诊所说…</span></a></li><li><a href="ai.html"><span class="en">Ask AI</span><span class="zh">问AI</span></a></li></ul></div>
+    <div><p class="foot-h"><span class="en">Get help</span><span class="zh">获取帮助</span></p><ul><li><a href="#letter"><span class="en">Get your records</span><span class="zh">申请记录</span></a></li><li><a href="rights.html"><span class="en">Your rights</span><span class="zh">你的权利</span></a></li><li><a href="ai.html"><span class="en">AI guide</span><span class="zh">AI 指南</span></a></li></ul></div>
     <div><p class="foot-h"><span class="en">The project</span><span class="zh">项目</span></p><ul><li><a href="why.html"><span class="en">Why it matters</span><span class="zh">为什么重要</span></a></li><li><a href="act.html"><span class="en">How we'll advocate</span><span class="zh">如何倡导</span></a></li><li><a href="method.html"><span class="en">How we know</span><span class="zh">依据</span></a></li></ul></div>
     <div><p class="foot-h"><span class="en">Get involved</span><span class="zh">参与</span></p><ul><li><a href="join.html"><span class="en">Volunteer</span><span class="zh">志愿者</span></a></li><li><a href="about.html"><span class="en">About</span><span class="zh">关于</span></a></li><li><a href="https://github.com/TommyWang469/clearchart/issues"><span class="en">Report a mistake</span><span class="zh">报告错误</span></a></li></ul></div>
   </nav>

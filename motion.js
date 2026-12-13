@@ -1,7 +1,7 @@
 // ClearChart: plays each small animation once, when it scrolls into view.
 // With reduced motion (or an old browser) everything is shown in its final state at once.
 (function () {
-  var els = document.querySelectorAll(".mark, .days");
+  var els = document.querySelectorAll(".days");
   var still = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
   if (still || !("IntersectionObserver" in window)) {
     els.forEach(function (e) { e.classList.add("in"); });

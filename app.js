@@ -55,17 +55,5 @@
   form.addEventListener("change", render);
   form.addEventListener("submit", function (e) { e.preventDefault(); });
   document.addEventListener("click", function (e) { if (e.target.closest("[data-setlang]")) render(); });
-  var st = $("starter");
-  if (st) st.addEventListener("submit", function (e) {
-    e.preventDefault();
-    ["kind", "who"].forEach(function (n) {
-      var v = st.querySelector("input[name=s-" + n + "]:checked").value;
-      form.querySelector("input[name=" + n + "][value=" + v + "]").checked = true;
-    });
-    render();
-    var still = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
-    form.scrollIntoView({ behavior: still ? "auto" : "smooth" });
-    form.querySelector("input[type=text]").focus({ preventScroll: true });
-  });
   render();
 })();
