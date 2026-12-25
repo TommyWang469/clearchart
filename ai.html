@@ -112,6 +112,7 @@
 (function () {
   var $ = function (i) { return document.getElementById(i); }, zh = function () { return document.documentElement.classList.contains("zh"); };
   var MARK = "[Paste the records here]", n = 0, edited = false;
+  var ZH = "Please answer in Simplified Chinese. Keep every number, unit, tooth number and code exactly as written, and show the original English next to each translated term.";
   var SAMPLE = { "p-dental": "Patient: Sample Person  DOB: 01/02/1990  Visit: 03/04/2026\nDr. Example: D0274 four bitewings. Tooth #30: D2392, two-surface filling planned. Note: small shadow between #30 and #31, watch or restore.\nGum chart, upper right: 3 2 3, 3 2 4, 4 3 4. No bleeding noted.",
     "p-eye": "Patient: Sample Child  DOB: 01/02/2015\nVisit 03/04/2025: axial length OD 24.10 mm, OS 24.05 mm. K OD 43.25/44.00.\nVisit 03/05/2026: axial length OD 24.22 mm, OS 24.19 mm. Topography: treatment zone centered, both eyes." };
   function kind() { return document.querySelector("[name=pk]:checked").value; }
@@ -124,13 +125,13 @@
     if (edited) return;
     var t = $("prep-in").value.trim(), r = ClearClean(t, $("prep-names").value);
     n = r.removed;
-    $("prep-out").value = t ? $(kind()).textContent.replace(MARK, function () { return r.text; }) : "";
+    $("prep-out").value = t ? $(kind()).textContent.replace(MARK, function () { return (zh() ? ZH + "\n\n" : "") + r.text; }) : "";
     $("prep-copied").textContent = "";
     count();
   }
   ["prep-in", "prep-names"].forEach(function (i) { $(i).addEventListener("input", build); });
   document.querySelectorAll("[name=pk]").forEach(function (e) { e.addEventListener("change", build); });
-  document.addEventListener("click", function (e) { if (e.target.closest("[data-setlang]")) setTimeout(count); });
+  document.addEventListener("click", function (e) { if (e.target.closest("[data-setlang]")) setTimeout(function () { build(); count(); }); });
   $("prep-out").addEventListener("input", function () { edited = !!$("prep-out").value; count(); if (!edited) $("prep-copied").textContent = ""; });
   $("prep-again").addEventListener("click", function () { edited = false; build(); });
   $("prep-sample").addEventListener("click", function () {
