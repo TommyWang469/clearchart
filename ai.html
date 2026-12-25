@@ -8,6 +8,8 @@
 <meta property="og:title" content="A second opinion from AI | ClearChart">
 <meta property="og:description" content="Once you have your dental or eye records, use an AI assistant as a second opinion: understand the plan, check what the records show, and bring better questions to your clinician.">
 <meta property="og:type" content="website">
+<meta property="og:image" content="https://tommywang469.github.io/clearchart/records.jpg">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="logo.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -62,7 +64,8 @@
     <div class="card"><h3 style="margin-top:0"><span class="en">Where to be careful</span><span class="zh">需要注意什么</span></h3><ul>
       <li><span class="en">It can be wrong and still sound sure</span><span class="zh">它可能出错，却说得很肯定</span></li>
       <li><span class="en">It can't examine you</span><span class="zh">它无法给你做检查</span></li>
-      <li><span class="en">Reading X-ray images is hard; it may miss things or see things that aren't there</span><span class="zh">读X光片很难，它可能漏看，也可能看出并不存在的东西</span></li>
+      <li><span class="en">Reading X-ray images is hard. In a 2025 test of 64 AI models on panoramic dental X-rays, the highest average score was 41.45% (<a href="https://arxiv.org/abs/2509.09254">study</a>). Ask it about the written notes instead.</span><span class="zh">读X光片很难。2025年一项研究用全景牙科X光片测试了64个AI模型，最高平均得分也只有41.45%（<a href="https://arxiv.org/abs/2509.09254">研究</a>）。请让它解释文字记录，而不是看片子。</span></li>
+      <li><span class="en">It has age limits. Claude accounts are for adults 18 and over (<a href="https://www.anthropic.com/legal/consumer-terms">terms</a>); ChatGPT users must be at least 13, and those under 18 need permission from a parent or guardian (<a href="https://openai.com/policies/terms-of-use/">terms</a>). For a child's records, a parent should do this step.</span><span class="zh">它有年龄限制。Claude账号仅限18岁及以上成年人（<a href="https://www.anthropic.com/legal/consumer-terms">条款</a>）；ChatGPT用户须年满13岁，未满18岁须获得父母或监护人许可（<a href="https://openai.com/policies/terms-of-use/">条款</a>）。孩子的记录应由家长来操作。</span></li>
       <li><span class="en">What you upload goes to the AI company</span><span class="zh">你上传的内容会发送给AI公司</span></li>
       <li><span class="en">It's not for emergencies</span><span class="zh">它不能用于紧急情况</span></li>
     </ul></div>
@@ -74,13 +77,75 @@
   <h2><span class="en">How to get a second opinion from AI</span><span class="zh">如何请AI给第二意见</span></h2>
   <ol class="steps">
     <li><span class="en"><b>Get your records.</b> X-rays, charts, notes and the written treatment plan. <a href="index.html">Write the request here</a>.</span><span class="zh"><b>拿到记录。</b>包括X光片、检查表、笔记和书面治疗计划。<a href="index.html">在这里写申请信</a>。</span></li>
-    <li><span class="en"><b>Remove what identifies you.</b> Keep the original. The simplest way is to paste only the text or measurements you want explained, without the name, date of birth, address, phone, insurance ID or patient number. If you share a file, work on a copy: a black box drawn over a PDF can leave the text underneath, and file names and labels on images can identify you too. If you're not sure it's clean, paste a short excerpt instead.</span><span class="zh"><b>删除身份信息。</b>请保留原件。最简单的做法是只粘贴你想了解的文字或测量值，不包括姓名、出生日期、地址、电话、保险卡号和病历号。如果要分享文件，请先复制一份再处理：在PDF上画黑框可能仍保留底下的文字，文件名和影像上的标签也可能暴露身份。如果不确定是否删干净了，就只粘贴一小段文字。</span></li>
+    <li><span class="en"><b>Remove what identifies you.</b> Keep the original. The simplest way is to paste only the text or measurements you want explained, without the name, date of birth, address, phone, insurance ID or patient number. If you share a file, work on a copy: a black box drawn over a PDF can leave the text underneath, and file names and labels on images can identify you too. If you're not sure it's clean, paste a short excerpt instead. <a href="#prep">Our tool can help with text</a>.</span><span class="zh"><b>删除身份信息。</b>请保留原件。最简单的做法是只粘贴你想了解的文字或测量值，不包括姓名、出生日期、地址、电话、保险卡号和病历号。如果要分享文件，请先复制一份再处理：在PDF上画黑框可能仍保留底下的文字，文件名和影像上的标签也可能暴露身份。如果不确定是否删干净了，就只粘贴一小段文字。<a href="#prep">我们的工具可以帮你处理文字</a>。</span></li>
     <li><span class="en"><b>Check the AI's privacy settings.</b> See who can access your chats and files, how long they're kept, and how to delete them. Turn off training on your chats if that's offered; the service may still keep them. HIPAA generally doesn't protect records you choose to put into a consumer AI service.</span><span class="zh"><b>检查AI的隐私设置。</b>查看谁能访问你的对话和文件、会保留多久、如何删除。如果可以，请关闭"用对话训练模型"；关闭后服务商仍可能保留对话。你自行把记录输入消费级AI服务后，这些记录通常不再受HIPAA保护。</span></li>
-    <li><span class="en"><b>Paste the records with one of the prompts below.</b> Add "Please answer in Chinese" if you'd like.</span><span class="zh"><b>粘贴记录，并使用下面的提示词。</b>如需中文回答，可加一句"Please answer in Chinese"。</span></li>
+    <li><span class="en"><b>Paste the records with a prompt.</b> <a href="#prep">Build one here</a> or copy one below. Add "Please answer in Chinese" if you'd like.</span><span class="zh"><b>把记录和提示词一起粘贴。</b><a href="#prep">在这里生成</a>，或复制下面的提示词。如需中文回答，可加一句"Please answer in Chinese"。</span></li>
     <li><span class="en"><b>Check the answer against your records.</b> Make sure the words and numbers it quotes are really there. AI can be wrong, even when it sounds sure. Anything that could change your care is a question for your clinician.</span><span class="zh"><b>对照记录核对回答。</b>确认它引用的文字和数字确实在记录里。AI可能出错，即使听起来很肯定。凡是可能影响治疗的内容，都要问医生。</span></li>
     <li><span class="en"><b>Bring the questions back.</b> Ask your clinician, or take the records to another licensed clinician for a human second opinion.</span><span class="zh"><b>带着问题回去。</b>问你的医生，或把记录带给另一位有执照的医生，听取真人的第二意见。</span></li>
   </ol>
 </div></section>
+
+<section id="prep"><div class="wrap narrow">
+  <h2><span class="en">Prepare your records for AI</span><span class="zh">整理记录，再交给AI</span></h2>
+  <p><span class="en">Paste text from your records. This takes out common personal details on your own device and builds a prompt you can check, edit and copy. Nothing is sent from this page. You choose where to paste it.</span><span class="zh">把记录里的文字粘贴到这里。本工具会在你自己的设备上去掉常见的个人信息，并生成一份提示词，供你核对、修改和复制。本页不会发送任何内容，由你决定粘贴到哪里。</span></p>
+  <noscript><p class="callout"><span class="en">Turn on JavaScript to use this tool, or copy a prompt below.</span><span class="zh">请启用JavaScript以使用此工具，或复制下面的提示词。</span></p></noscript>
+  <fieldset>
+    <legend><span class="en">Kind of records</span><span class="zh">记录类型</span></legend>
+    <label class="choice"><input type="radio" name="pk" value="p-dental" checked><span><span class="en">Dental</span><span class="zh">牙科</span></span></label>
+    <label class="choice"><input type="radio" name="pk" value="p-eye"><span><span class="en">Eye care / Ortho-K</span><span class="zh">眼科 / 角膜塑形镜</span></span></label>
+    <label class="field" style="margin-top:14px"><span><span class="en">Names to take out: patient, parent, clinic (separate with commas)</span><span class="zh">要去掉的姓名：患者、家长、诊所（用逗号分开）</span></span><input type="text" id="prep-names" autocomplete="off"></label>
+    <label class="field"><span><span class="en">Text from your records</span><span class="zh">记录中的文字</span></span><textarea id="prep-in" rows="7" autocomplete="off" spellcheck="false"></textarea></label>
+    <p class="note"><span class="en">No records yet? </span><span class="zh">还没有记录？</span><button type="button" class="btn ghost" id="prep-sample"><span class="en">Try a made-up sample</span><span class="zh">试试虚构的样本</span></button></p>
+  </fieldset>
+  <fieldset>
+    <legend><span class="en">Your prompt: read it before you copy</span><span class="zh">你的提示词：复制前请先读一遍</span></legend>
+    <p class="note" role="status" id="prep-count"></p>
+    <label class="field"><span><span class="en">You can edit this</span><span class="zh">可以修改</span></span><textarea id="prep-out" rows="12" autocomplete="off" spellcheck="false" lang="en"></textarea></label>
+    <p><span class="en"><b>The tool can miss things.</b> Look for names, birth dates, addresses and ID numbers before you copy. Visit dates usually stay in, because they help compare changes over time.</span><span class="zh"><b>本工具可能有遗漏。</b>复制前，请检查是否还有姓名、出生日期、地址、病历号和保险号。就诊日期通常会保留，因为它有助于比较前后变化。</span></p>
+    <p class="note" id="prep-edited" role="status" hidden><span class="en">You edited this prompt, so it no longer updates from the boxes above.</span><span class="zh">你已修改提示词，所以它不再随上面的内容更新。</span> <button type="button" class="btn ghost" id="prep-again"><span class="en">Discard my edits and rebuild</span><span class="zh">放弃修改，重新生成</span></button></p>
+    <button type="button" class="btn" id="prep-copy"><span class="en">Copy my prompt</span><span class="zh">复制提示词</span></button>
+    <p class="note" role="status" id="prep-copied"></p>
+  </fieldset>
+</div></section>
+<script src="clean.js"></script>
+<script>
+(function () {
+  var $ = function (i) { return document.getElementById(i); }, zh = function () { return document.documentElement.classList.contains("zh"); };
+  var MARK = "[Paste the records here]", n = 0, edited = false;
+  var SAMPLE = { "p-dental": "Patient: Sample Person  DOB: 01/02/1990  Visit: 03/04/2026\nDr. Example: D0274 four bitewings. Tooth #30: D2392, two-surface filling planned. Note: small shadow between #30 and #31, watch or restore.\nGum chart, upper right: 3 2 3, 3 2 4, 4 3 4. No bleeding noted.",
+    "p-eye": "Patient: Sample Child  DOB: 01/02/2015\nVisit 03/04/2025: axial length OD 24.10 mm, OS 24.05 mm. K OD 43.25/44.00.\nVisit 03/05/2026: axial length OD 24.22 mm, OS 24.19 mm. Topography: treatment zone centered, both eyes." };
+  function kind() { return document.querySelector("[name=pk]:checked").value; }
+  function count() {
+    $("prep-count").textContent = !$("prep-in").value.trim() ? "" : zh() ? "已替换 " + n + " 处可能的个人信息。请自己再检查一遍。" : "Likely personal details replaced: " + n + ". Check for any it missed.";
+    $("prep-edited").hidden = !edited;
+  }
+  // once the reader edits the prompt, never overwrite it: that could bring back a name they took out
+  function build() {
+    if (edited) return;
+    var t = $("prep-in").value.trim(), r = ClearClean(t, $("prep-names").value);
+    n = r.removed;
+    $("prep-out").value = t ? $(kind()).textContent.replace(MARK, function () { return r.text; }) : "";
+    $("prep-copied").textContent = "";
+    count();
+  }
+  ["prep-in", "prep-names"].forEach(function (i) { $(i).addEventListener("input", build); });
+  document.querySelectorAll("[name=pk]").forEach(function (e) { e.addEventListener("change", build); });
+  document.addEventListener("click", function (e) { if (e.target.closest("[data-setlang]")) setTimeout(count); });
+  $("prep-out").addEventListener("input", function () { edited = !!$("prep-out").value; count(); if (!edited) $("prep-copied").textContent = ""; });
+  $("prep-again").addEventListener("click", function () { edited = false; build(); });
+  $("prep-sample").addEventListener("click", function () {
+    if (edited) { $("prep-edited").scrollIntoView({ block: "center" }); return; }
+    $("prep-in").value = SAMPLE[kind()]; $("prep-names").value = kind() === "p-eye" ? "Sample Child" : "Sample Person"; build();
+  });
+  $("prep-copy").addEventListener("click", function () {
+    var o = $("prep-out"), s = $("prep-copied");
+    if (!o.value) { s.textContent = zh() ? "请先粘贴记录。" : "Paste your records first."; return; }
+    var ok = function () { s.textContent = zh() ? "已复制。" : "Copied."; };
+    var no = function () { o.select(); s.textContent = zh() ? "无法自动复制，请手动复制选中的文字。" : "Couldn't copy automatically. The text is selected, so copy it by hand."; };
+    if (navigator.clipboard) navigator.clipboard.writeText(o.value).then(ok, no); else no();
+  });
+})();
+</script>
 
 <section id="prompts"><div class="wrap narrow">
   <h2><span class="en">Prompts you can copy</span><span class="zh">可复制的提示词</span></h2>
@@ -121,7 +186,7 @@ Explain in plain words what this kind of image or page is used for. If my clinic
 
 <section id="next"><div class="wrap narrow">
   <h2><span class="tag planned"><span class="en">Planned</span><span class="zh">计划中</span></span> <span class="en">Next: AI built into ClearChart</span><span class="zh">下一步：把AI内置到ClearChart</span></h2>
-  <p><span class="en">Today, nothing you type on this site is sent anywhere: you choose an AI assistant and decide what to share with it. Later, with support from AI companies, we plan to build an optional second-opinion helper into the site. It would help you remove personal details on your own device and show you exactly what would be sent before you approve it. Then it would explain the records in English, Chinese or Spanish and end with a list of questions for your clinician.</span><span class="zh">目前，你在本网站输入的内容不会被发送到任何地方：由你选择AI助手，并决定分享什么。之后，我们计划在AI公司的支持下，在网站里内置一个可自愿开启的第二意见助手。它会帮你在自己的设备上删除个人信息，并在发送前让你逐项查看将要发送的内容，确认后才发送。然后它会用中文、英文或西班牙语解释记录，最后给出一份要问医生的问题清单。</span></p>
+  <p><span class="en">Today, nothing you type on this site is sent anywhere: you choose an AI assistant and decide what to share with it. Later, with support from AI companies, we plan to build an optional second-opinion helper into the site. The first piece, <a href="#prep">taking out personal details on your own device</a>, works today. The helper would show you exactly what would be sent before you approve it. Then it would explain the records in English, Chinese or Spanish and end with a list of questions for your clinician.</span><span class="zh">目前，你在本网站输入的内容不会被发送到任何地方：由你选择AI助手，并决定分享什么。之后，我们计划在AI公司的支持下，在网站里内置一个可自愿开启的第二意见助手。第一步，<a href="#prep">在你自己的设备上去掉个人信息</a>，现在已经可以使用。这个助手会在发送前让你查看将要发送的内容，确认后才发送。然后它会用中文、英文或西班牙语解释记录，最后给出一份要问医生的问题清单。</span></p>
   <h3><span class="en">Our promises for that helper</span><span class="zh">我们对这个助手的承诺</span></h3>
   <ul>
     <li><span class="en">Off until you turn it on, with a plain notice of what is sent and to whom before anything leaves your device.</span><span class="zh">默认关闭；在任何内容离开你的设备之前，先清楚告知会发送什么、发给谁。</span></li>

@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Printable flyer | ClearChart</title>
+<meta name="description" content="A one-page flyer in English and Chinese about your right to your dental and eye records in California.">
+<meta property="og:title" content="Your dental and eye records: a one-page flyer | ClearChart">
+<meta property="og:description" content="In California, copies are due within 15 days of your request. Free letter, English and Chinese.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://tommywang469.github.io/clearchart/records.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<style>
+  @page { size:letter; margin:.6in; }
+  * { box-sizing:border-box; }
+  body { margin:0 auto; padding:24px; max-width:7.6in; font:17px/1.45 "Public Sans",system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif; color:#112f43; background:#fff; }
+  h1 { font:700 40px/1.12 Georgia,"Times New Roman",serif; margin:0 0 6px; }
+  h1 + p { font-size:26px; font-weight:700; margin:0 0 20px; }
+  .cols { display:grid; grid-template-columns:1fr 1fr; gap:28px; border-block:2px solid #006d69; padding:16px 0; }
+  ul { margin:0; padding-left:1.1em; } li { margin-bottom:9px; }
+  .go { display:flex; gap:24px; align-items:center; margin:20px 0; }
+  .go img { width:170px; height:170px; flex:none; }
+  .go p { margin:0 0 6px; } .go b { font-size:21px; } .url { font-weight:700; overflow-wrap:anywhere; color:#005350; }
+  small { display:block; font-size:13px; color:#405568; border-top:1px solid #d4e1e4; padding-top:10px; }
+  .bar { margin:0 0 22px; } button { font:600 16px/1 inherit; font-family:inherit; padding:12px 18px; background:#006d69; color:#fff; border:0; border-radius:8px; cursor:pointer; margin-right:12px; }
+  a { color:#006d69; }
+  @media (max-width:560px) { .cols { grid-template-columns:1fr; } .go { flex-direction:column; align-items:flex-start; } h1 { font-size:32px; } }
+  @media print { .bar { display:none; } body { padding:0; } }
+</style>
+</head>
+<body>
+<p class="bar"><button type="button" onclick="print()">Print / 打印</button><a href="index.html">ClearChart</a></p>
+<main>
+<h1>Your dental and eye records are yours to ask for.</h1>
+<p lang="zh-Hans">你有权索取自己的牙科和眼科记录。</p>
+<div class="cols">
+  <ul>
+    <li>In California, clinics generally must send copies <b>within 15 days</b> of receiving your request. A small copying fee may apply.</li>
+    <li>You can ask for X-rays, charts, notes and eye measurements.</li>
+    <li>A clinic can't withhold records because you owe money for care.</li>
+    <li>Parents can usually ask for a child's records.</li>
+  </ul>
+  <ul lang="zh-Hans">
+    <li>在加州，诊所收到申请后一般须在<b>15天内</b>发出副本，可能收取少量复印费。</li>
+    <li>你可以索取X光片、检查表、医生笔记和眼睛测量数据。</li>
+    <li>诊所不能因为你尚未付清诊疗费而扣留记录。</li>
+    <li>家长通常可以索取孩子的记录。</li>
+  </ul>
+</div>
+<div class="go">
+  <img src="qr.svg" alt="QR code for the ClearChart website">
+  <div>
+    <p><b>Free request letter. No sign-up.</b></p>
+    <p lang="zh-Hans"><b>免费生成申请信，无需注册。</b></p>
+    <p class="url">tommywang469.github.io/clearchart</p>
+  </div>
+</div>
+<small>California Health &amp; Safety Code § 123110(b), (i). ClearChart is an independent student project, not a government or clinic website. General information, not legal or medical advice. <span lang="zh-Hans">独立学生项目，非政府或诊所网站。仅为一般信息，不构成法律或医疗建议。</span></small>
+</main>
+</body>
+</html>
